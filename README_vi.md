@@ -175,6 +175,7 @@ Sau 13 mục này, mục 8 (AI Data Center) và các chứng chỉ là bước t
 | LinkedIn Learning — Kubernetes: Provisioning for Infrastructure as Code (Carlos Nunez) | 💰🎥 | https://www.linkedin.com/learning/kubernetes-provisioning-for-infrastructure-as-code |
 | LinkedIn Learning — Getting Started with Kubernetes (learning path) | 💰🎥 | https://www.linkedin.com/learning/paths/getting-started-with-kubernetes |
 | roadmap.sh — Kubernetes | 🆓📄 | https://roadmap.sh/kubernetes |
+| HAMi Workshop (Project-HAMi) — GPU virtualization & sharing trên Kubernetes: cài đặt trên cluster GPU thật hoặc fake-GPU, chia sẻ vGPU/core, cô lập memory, giám sát; kèm lab + khoá thực hành | 🆓🧪 | https://github.com/Project-HAMi/hami-workshop |
 
 ### Infrastructure as Code: Terraform, Ansible
 | Tài nguyên | Loại | Link |
@@ -376,6 +377,14 @@ Sau 13 mục này, mục 8 (AI Data Center) và các chứng chỉ là bước t
 | ebpf.io | 🆓📄 | https://ebpf.io/ |
 | Cilium docs | 🆓📄 | https://docs.cilium.io/ |
 | Istio docs | 🆓📄 | https://istio.io/latest/docs/ |
+| ⭐ AI Networking Academy — RDMA, RoCEv2, InfiniBand, NCCL, lossless Ethernet: 76 bài học + lab fault-injection ngay trên trình duyệt, lab trên card ConnectX thật, chấm điểm tự động | 🆓🧪 | https://github.com/jurajliskalc/ai-networking-academy |
+| AI/ML Data Center Fabric reference implementation (Rauf Arshad) — EVPN VXLAN + RoCEv2 QoS trên Arista cEOS bằng containerlab, Ansible, kiểm thử pyATS, telemetry gNMI | 🆓🧪 | https://github.com/raufarshad/ai-rocev2-lab |
+| AI/GPU Infrastructure Labs (Mohammad Tahir) — fabric 4 node DGX Spark qua Juniper PTX: `ib_write_bw` RoCE đạt line rate, số đo NCCL AllReduce, mega lab NCP-AIN trên EVE-NG, MTGPU-Sim | 🆓🧪 | https://github.com/tahiritian/ai_gpu_eveng_labs |
+| Lab mô phỏng lossless AI fabric — incast và áp lực hàng đợi trên spine-leaf containerlab: FRR BGP EVPN, tc PRIO/RED/ECN của Linux, RoCEv2 tổng hợp, ghi rõ giới hạn mô phỏng | 🆓🧪 | https://github.com/Namanbhatt-01/lossless-ai-fabric-emulation-lab |
+| Lab fabric network-training (mrfalc0n) — containerlab + Arista EOS/SONiC: BGP-EVPN/VXLAN underlay/overlay và phần cấu hình RoCEv2 (PFC, ECN/WRED, DSCP-to-queue, ECMP entropy) | 🆓🧪 | https://github.com/mrfalc0n/network-training |
+| Lab RoCE training trên Nokia SR Linux — AllReduce vòng kiểu NCCL qua RoCEv2 trên fabric Clos bằng containerlab | 🆓🧪 | https://github.com/shakeerahmedshaik/nokia-ai-training-roce-lab |
+| AI DC network validation & automated RCA — leaf-spine EVPN/VXLAN bằng containerlab: bộ test pytest, benchmark failover BGP, failure injection, phân tích nguyên nhân gốc theo rule | 🆓🧪 | https://github.com/cloudmlops7/ai-dc-network-validation |
+| Lab bare metal GPU cluster (Eniz Aksoy) — V100 + ConnectX-3 40GbE: từ IPMI/BMC và cài Ubuntu đến RDMA/RoCEv2 và distributed training NCCL | 🆓🧪 | https://github.com/Enizaksoy/lab-baremetal-gpu-cluster |
 
 🧪 **Làm** (cần 2 máy có NIC tốc độ cao — tôi dùng 2 DGX Spark nối bằng một sợi cáp QSFP; writeup ở mục Dự án thực hành)
 1. `iperf3` (TCP) vs `ib_write_bw` (RDMA, perftest).
@@ -669,6 +678,7 @@ Simulator thi CKA/CKAD/CKS: https://killer.sh/
 | https://github.com/ai-infra-curriculum/ai-infra-engineer-learning | 10 module, 62 lab, 3 project (model serving → MLOps pipeline → LLM deployment) |
 | https://github.com/ai-infra-curriculum/ai-infra-performance-learning | Track performance engineer: CUDA, Nsight, compression, transformer kernels |
 | https://github.com/DataTalksClub/mlops-zoomcamp | Nộp project để được peer review miễn phí |
+| ⭐ AI Factory Operations Lab (ld-singh) — học GPU/HPC infrastructure ops mà không cần sở hữu GPU: K8s GPU scheduling, HAMi, Slurm, observability, serving vLLM; chạy miễn phí trên laptop, xác thực trên 1 GPU rẻ | https://github.com/ld-singh/ai-factory-ops-lab |
 
 **Sơ đồ lab của tôi**: hai DGX Spark (GB10) nối bằng một sợi cáp QSFP, vLLM tensor parallel trên cả hai node.
 
