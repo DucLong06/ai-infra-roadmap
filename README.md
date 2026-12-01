@@ -174,6 +174,7 @@ After these, Section 8 (AI Data Center) and the certifications are the natural n
 | LinkedIn Learning — Kubernetes: Provisioning for Infrastructure as Code (Carlos Nunez) | 💰🎥 | https://www.linkedin.com/learning/kubernetes-provisioning-for-infrastructure-as-code |
 | LinkedIn Learning — Getting Started with Kubernetes (learning path) | 💰🎥 | https://www.linkedin.com/learning/paths/getting-started-with-kubernetes |
 | roadmap.sh — Kubernetes | 🆓📄 | https://roadmap.sh/kubernetes |
+| HAMi Workshop (Project-HAMi) — GPU virtualization & sharing on Kubernetes: install on a real or fake-GPU cluster, vGPU/core sharing, memory isolation, monitoring; labs + hands-on course | 🆓🧪 | https://github.com/Project-HAMi/hami-workshop |
 
 ### Infrastructure as Code: Terraform, Ansible
 | Resource | Type | Link |
@@ -375,6 +376,14 @@ After these, Section 8 (AI Data Center) and the certifications are the natural n
 | ebpf.io | 🆓📄 | https://ebpf.io/ |
 | Cilium docs | 🆓📄 | https://docs.cilium.io/ |
 | Istio docs | 🆓📄 | https://istio.io/latest/docs/ |
+| ⭐ AI Networking Academy — RDMA, RoCEv2, InfiniBand, NCCL, lossless Ethernet: 76 lessons + fault-injection labs in the browser, hardware labs on real ConnectX adapters, automated grading | 🆓🧪 | https://github.com/jurajliskalc/ai-networking-academy |
+| AI/ML Data Center Fabric reference implementation (Rauf Arshad) — EVPN VXLAN + RoCEv2 QoS on Arista cEOS in containerlab, Ansible automation, pyATS validation, gNMI telemetry | 🆓🧪 | https://github.com/raufarshad/ai-rocev2-lab |
+| AI/GPU Infrastructure Labs (Mohammad Tahir) — 4-node DGX Spark fabric over Juniper PTX: RoCE `ib_write_bw` at line rate, NCCL AllReduce numbers, NCP-AIN mega lab on EVE-NG, MTGPU-Sim | 🆓🧪 | https://github.com/tahiritian/ai_gpu_eveng_labs |
+| Lossless AI fabric emulation lab — incast and queue pressure in a containerlab spine-leaf: FRR BGP EVPN, Linux tc PRIO/RED/ECN, synthetic RoCEv2, with explicit emulation-fidelity boundaries | 🆓🧪 | https://github.com/Namanbhatt-01/lossless-ai-fabric-emulation-lab |
+| Network-training fabric lab (mrfalc0n) — containerlab + Arista EOS/SONiC: BGP-EVPN/VXLAN underlay/overlay and the RoCEv2 config surface (PFC, ECN/WRED, DSCP-to-queue, ECMP entropy) | 🆓🧪 | https://github.com/mrfalc0n/network-training |
+| Nokia SR Linux RoCE training lab — NCCL-style ring AllReduce over RoCEv2 on a Clos fabric in containerlab | 🆓🧪 | https://github.com/shakeerahmedshaik/nokia-ai-training-roce-lab |
+| AI DC network validation & automated RCA — containerlab leaf-spine EVPN/VXLAN: pytest suites, BGP failover benchmarking, failure injection, rule-based root-cause analysis | 🆓🧪 | https://github.com/cloudmlops7/ai-dc-network-validation |
+| Bare metal GPU cluster lab (Eniz Aksoy) — V100 + ConnectX-3 40GbE, from IPMI/BMC and Ubuntu install to RDMA/RoCEv2 and NCCL distributed training | 🆓🧪 | https://github.com/Enizaksoy/lab-baremetal-gpu-cluster |
 
 🧪 **Do** (needs two machines with high-speed NICs — I use two DGX Spark linked over one QSFP cable; writeup in Hands-on projects)
 1. `iperf3` (TCP) vs `ib_write_bw` (RDMA, perftest).
@@ -668,6 +677,7 @@ Exam simulator for CKA/CKAD/CKS: https://killer.sh/
 | https://github.com/ai-infra-curriculum/ai-infra-engineer-learning | 10 modules, 62 labs, 3 projects (model serving → MLOps pipeline → LLM deployment) |
 | https://github.com/ai-infra-curriculum/ai-infra-performance-learning | Performance-engineer track: CUDA, Nsight, compression, transformer kernels |
 | https://github.com/DataTalksClub/mlops-zoomcamp | Submit a project for free peer review |
+| ⭐ AI Factory Operations Lab (ld-singh) — learn GPU/HPC infrastructure ops without owning a GPU: K8s GPU scheduling, HAMi, Slurm, observability, vLLM serving; run it free on a laptop, validate on one cheap GPU | https://github.com/ld-singh/ai-factory-ops-lab |
 
 **My lab topology**: two DGX Spark (GB10) linked by one QSFP cable, vLLM tensor parallel across both nodes.
 
