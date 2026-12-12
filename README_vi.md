@@ -664,6 +664,8 @@ Sau 13 mục này, mục 8 (AI Data Center) và các chứng chỉ là bước t
 | 3 | NVIDIA NCP-AIN — AI Networking | https://www.nvidia.com/en-us/learn/certification/ |
 | 4 | NVIDIA NCP-AII / NCP-AIO — AI Infrastructure / AI Operations (Professional) | https://www.nvidia.com/en-us/learn/certification/ |
 | 5 | CLLMSP → CLLMSE (Red Team Leaders) hoặc CAISP (Practical DevSecOps) — bảo mật LLM / AI | https://courses.redteamleaders.com/exams/73c286aa-2944-4f26-82ba-0ca14a05a4b7 · https://www.practical-devsecops.com/certified-ai-security-professional/ |
+| 6 | NVIDIA NCA-APC — AI Power and Cooling (Associate) | https://www.nvidia.com/en-us/learn/certification/ai-power-and-cooling-associate/ |
+| 7 | NVIDIA NCP-ARI — AI Rack and Interconnect (Professional) | https://www.nvidia.com/en-us/learn/certification/ai-rack-and-interconnect-professional/ |
 
 Simulator thi CKA/CKAD/CKS: https://killer.sh/
 
@@ -679,6 +681,7 @@ Simulator thi CKA/CKAD/CKS: https://killer.sh/
 | https://github.com/ai-infra-curriculum/ai-infra-performance-learning | Track performance engineer: CUDA, Nsight, compression, transformer kernels |
 | https://github.com/DataTalksClub/mlops-zoomcamp | Nộp project để được peer review miễn phí |
 | ⭐ AI Factory Operations Lab (ld-singh) — học GPU/HPC infrastructure ops mà không cần sở hữu GPU: K8s GPU scheduling, HAMi, Slurm, observability, serving vLLM; chạy miễn phí trên laptop, xác thực trên 1 GPU rẻ | https://github.com/ld-singh/ai-factory-ops-lab |
+| https://github.com/Seanbo5386/dc-lab-sim | 🧪 dc-lab-sim (Seanbo5386) — simulator lab datacenter chạy ngay trên trình duyệt để ôn thi NCP-AII: mô phỏng DGX SuperPOD 8 node với 64 GPU, terminal mô phỏng sát thực tế với hơn 140 lệnh (nvidia-smi, ipmitool, dcgmi, ibstat), kịch bản fault-injection theo DGX A100-H100-H200-B200-GB200-VR200; không cần phần cứng, bản demo trực tuyến https://www.dclabsim.com |
 
 **Sơ đồ lab của tôi**: hai DGX Spark (GB10) nối bằng một sợi cáp QSFP, vLLM tensor parallel trên cả hai node.
 
