@@ -682,7 +682,7 @@ Simulator thi CKA/CKAD/CKS: https://killer.sh/
 | https://github.com/ai-infra-curriculum/ai-infra-performance-learning | Track performance engineer: CUDA, Nsight, compression, transformer kernels |
 | https://github.com/DataTalksClub/mlops-zoomcamp | Nộp project để được peer review miễn phí |
 | ⭐ AI Factory Operations Lab (ld-singh) — học GPU/HPC infrastructure ops mà không cần sở hữu GPU: K8s GPU scheduling, HAMi, Slurm, observability, serving vLLM; chạy miễn phí trên laptop, xác thực trên 1 GPU rẻ | https://github.com/ld-singh/ai-factory-ops-lab |
-| 🧪 dc-lab-sim (Seanbo5386) — simulator lab datacenter chạy ngay trên trình duyệt để ôn thi NCP-AII: mô phỏng DGX SuperPOD 8 node với 64 GPU, terminal thật với hơn 140 lệnh (nvidia-smi, ipmitool, dcgmi, ibstat), kịch bản fault-injection theo DGX A100-H100-H200-B200-GB200-VR200; không cần phần cứng, bản demo trực tuyến https://www.dclabsim.com | https://github.com/Seanbo5386/dc-lab-sim |
+| https://github.com/Seanbo5386/dc-lab-sim | 🧪 dc-lab-sim (Seanbo5386) — simulator lab datacenter chạy ngay trên trình duyệt để ôn thi NCP-AII: mô phỏng DGX SuperPOD 8 node với 64 GPU, terminal mô phỏng sát thực tế với hơn 140 lệnh (nvidia-smi, ipmitool, dcgmi, ibstat), kịch bản fault-injection theo DGX A100-H100-H200-B200-GB200-VR200; không cần phần cứng, bản demo trực tuyến https://www.dclabsim.com |
 
 **Sơ đồ lab của tôi**: hai DGX Spark (GB10) nối bằng một sợi cáp QSFP, vLLM tensor parallel trên cả hai node.
 
