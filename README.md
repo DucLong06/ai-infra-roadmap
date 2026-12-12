@@ -665,7 +665,6 @@ After these, Section 8 (AI Data Center) and the certifications are the natural n
 | 5 | CLLMSP → CLLMSE (Red Team Leaders) or CAISP (Practical DevSecOps) — LLM / AI security | https://courses.redteamleaders.com/exams/73c286aa-2944-4f26-82ba-0ca14a05a4b7 · https://www.practical-devsecops.com/certified-ai-security-professional/ |
 | 6 | NVIDIA NCA-APC — AI Power and Cooling (Associate) | https://www.nvidia.com/en-us/learn/certification/ai-power-and-cooling-associate/ |
 | 7 | NVIDIA NCP-ARI — AI Rack and Interconnect (Professional) | https://www.nvidia.com/en-us/learn/certification/ai-rack-and-interconnect-professional/ |
-| 8 | NVIDIA NCP-AAI — Agentic AI (Professional) | https://www.nvidia.com/en-us/learn/certification/agentic-ai-professional/ |
 
 Exam simulator for CKA/CKAD/CKS: https://killer.sh/
 
