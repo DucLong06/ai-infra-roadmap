@@ -384,6 +384,8 @@ After these, Section 8 (AI Data Center) and the certifications are the natural n
 | Nokia SR Linux RoCE training lab — NCCL-style ring AllReduce over RoCEv2 on a Clos fabric in containerlab | 🆓🧪 | https://github.com/shakeerahmedshaik/nokia-ai-training-roce-lab |
 | AI DC network validation & automated RCA — containerlab leaf-spine EVPN/VXLAN: pytest suites, BGP failover benchmarking, failure injection, rule-based root-cause analysis | 🆓🧪 | https://github.com/cloudmlops7/ai-dc-network-validation |
 | Bare metal GPU cluster lab (Eniz Aksoy) — V100 + ConnectX-3 40GbE, from IPMI/BMC and Ubuntu install to RDMA/RoCEv2 and NCCL distributed training | 🆓🧪 | https://github.com/Enizaksoy/lab-baremetal-gpu-cluster |
+| NCP Academy Lab (pelarimaratoon) — full self-paced NCP HGX course on your laptop: 42 lessons in 6 modules (GPU foundations, InfiniBand, Cumulus Linux/NVUE, BGP/EVPN, Base Command Manager, Kubernetes, AI networking) with a Docker leaf-spine lab plus an InfiniBand simulator, 116 auto-verified exercises, quizzes and a practice exam | 🆓🧪 | https://github.com/pelarimaratoon/ncp-academy-lab |
+| NCP HGX Fabric Lab (pelarimaratoon) — 116 hands-on use cases in 6 levels on a Cumulus-style Ethernet fabric (BGP, EVPN/VXLAN, real ECN marking, PFC/DCQCN models) plus an InfiniBand subnet simulator and a 4-node ring all-reduce, with automatic verification; runs in Docker | 🆓🧪 | https://github.com/pelarimaratoon/ncp-hgx-fabric-lab |
 
 🧪 **Do** (needs two machines with high-speed NICs — I use two DGX Spark linked over one QSFP cable; writeup in Hands-on projects)
 1. `iperf3` (TCP) vs `ib_write_bw` (RDMA, perftest).
@@ -665,6 +667,7 @@ After these, Section 8 (AI Data Center) and the certifications are the natural n
 | 5 | CLLMSP → CLLMSE (Red Team Leaders) or CAISP (Practical DevSecOps) — LLM / AI security | https://courses.redteamleaders.com/exams/73c286aa-2944-4f26-82ba-0ca14a05a4b7 · https://www.practical-devsecops.com/certified-ai-security-professional/ |
 | 6 | NVIDIA NCA-APC — AI Power and Cooling (Associate) | https://www.nvidia.com/en-us/learn/certification/ai-power-and-cooling-associate/ |
 | 7 | NVIDIA NCP-ARI — AI Rack and Interconnect (Professional) | https://www.nvidia.com/en-us/learn/certification/ai-rack-and-interconnect-professional/ |
+| 8 | NVIDIA NCP-AAI — Agentic AI (Professional) | https://www.nvidia.com/en-us/learn/certification/agentic-ai-professional/ |
 
 Exam simulator for CKA/CKAD/CKS: https://killer.sh/
 
