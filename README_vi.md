@@ -172,6 +172,7 @@ Sau 13 mục này, mục 8 (AI Data Center) và các chứng chỉ là bước t
 | Killercoda — lab trên trình duyệt | 🆓🧪 | https://killercoda.com/ |
 | KodeKloud — khoá học & lab | 🆓/💰🎥🧪 | https://www.kodekloud.com/ |
 | Udemy — Certified Kubernetes Administrator (CKA) with Practice Tests (Mumshad Mannambeth) | 💰🎥 | https://www.udemy.com/course/certified-kubernetes-administrator-with-practice-tests/ |
+| Udemy — Kubernetes Certified Application Developer (CKAD) with Tests (Mumshad Mannambeth; lab chạy trên KodeKloud, kèm coupon trong khoá) | 💰🎥🧪 | https://www.udemy.com/course/certified-kubernetes-application-developer/ |
 | LinkedIn Learning — Kubernetes: Provisioning for Infrastructure as Code (Carlos Nunez) | 💰🎥 | https://www.linkedin.com/learning/kubernetes-provisioning-for-infrastructure-as-code |
 | LinkedIn Learning — Getting Started with Kubernetes (learning path) | 💰🎥 | https://www.linkedin.com/learning/paths/getting-started-with-kubernetes |
 | roadmap.sh — Kubernetes | 🆓📄 | https://roadmap.sh/kubernetes |
@@ -410,7 +411,7 @@ Sau 13 mục này, mục 8 (AI Data Center) và các chứng chỉ là bước t
 | LinkedIn Learning — Securing Containers and Kubernetes Ecosystem (Sam Sehgal) | 💰🎥 | https://www.linkedin.com/learning/securing-containers-and-kubernetes-ecosystem |
 | LinkedIn Learning — Cert Prep: Kubernetes and Cloud Native Security Associate (KCSA) (Michael Levan) | 💰🎥 | https://www.linkedin.com/learning/cert-prep-kubernetes-and-cloud-native-security-associate-kcsa |
 | LinkedIn Learning — Understanding Zero Trust (Malcolm Shore) | 💰🎥 | https://www.linkedin.com/learning/ (tìm theo tên) |
-| KodeKloud — khoá CKS & challenges | 💰🎥🧪 | https://www.kodekloud.com/ |
+| KodeKloud — khoá CKS & challenges | 💰🎥🧪 | https://kodekloud.com/courses/certified-kubernetes-security-specialist-cks |
 | Killercoda — kịch bản CKS | 🆓🧪 | https://killercoda.com/ |
 
 ### Sách & docs
