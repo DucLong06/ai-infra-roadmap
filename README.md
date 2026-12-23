@@ -171,6 +171,7 @@ After these, Section 8 (AI Data Center) and the certifications are the natural n
 | Killercoda — browser labs | 🆓🧪 | https://killercoda.com/ |
 | KodeKloud — courses & labs | 🆓/💰🎥🧪 | https://www.kodekloud.com/ |
 | Udemy — Certified Kubernetes Administrator (CKA) with Practice Tests (Mumshad Mannambeth) | 💰🎥 | https://www.udemy.com/course/certified-kubernetes-administrator-with-practice-tests/ |
+| Udemy — Kubernetes Certified Application Developer (CKAD) with Tests (Mumshad Mannambeth; labs run on KodeKloud, coupon included) | 💰🎥🧪 | https://www.udemy.com/course/certified-kubernetes-application-developer/ |
 | LinkedIn Learning — Kubernetes: Provisioning for Infrastructure as Code (Carlos Nunez) | 💰🎥 | https://www.linkedin.com/learning/kubernetes-provisioning-for-infrastructure-as-code |
 | LinkedIn Learning — Getting Started with Kubernetes (learning path) | 💰🎥 | https://www.linkedin.com/learning/paths/getting-started-with-kubernetes |
 | roadmap.sh — Kubernetes | 🆓📄 | https://roadmap.sh/kubernetes |
@@ -409,7 +410,7 @@ After these, Section 8 (AI Data Center) and the certifications are the natural n
 | LinkedIn Learning — Securing Containers and Kubernetes Ecosystem (Sam Sehgal) | 💰🎥 | https://www.linkedin.com/learning/securing-containers-and-kubernetes-ecosystem |
 | LinkedIn Learning — Cert Prep: Kubernetes and Cloud Native Security Associate (KCSA) (Michael Levan) | 💰🎥 | https://www.linkedin.com/learning/cert-prep-kubernetes-and-cloud-native-security-associate-kcsa |
 | LinkedIn Learning — Understanding Zero Trust (Malcolm Shore) | 💰🎥 | https://www.linkedin.com/learning/ (search title) |
-| KodeKloud — CKS course & challenges | 💰🎥🧪 | https://www.kodekloud.com/ |
+| KodeKloud — CKS course & challenges | 💰🎥🧪 | https://kodekloud.com/courses/certified-kubernetes-security-specialist-cks |
 | Killercoda — CKS scenarios | 🆓🧪 | https://killercoda.com/ |
 
 ### Books & docs
