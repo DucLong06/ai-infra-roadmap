@@ -388,6 +388,7 @@ Sau 13 mục này, mục 8 (AI Data Center) và các chứng chỉ là bước t
 | Lab bare metal GPU cluster (Eniz Aksoy) — V100 + ConnectX-3 40GbE: từ IPMI/BMC và cài Ubuntu đến RDMA/RoCEv2 và distributed training NCCL | 🆓🧪 | https://github.com/Enizaksoy/lab-baremetal-gpu-cluster |
 | NCP Academy Lab (pelarimaratoon) — khóa học NCP HGX tự học ngay trên laptop: 42 bài trong 6 module (nền tảng GPU, InfiniBand, Cumulus Linux/NVUE, BGP/EVPN, Base Command Manager, Kubernetes, AI networking) kèm lab leaf-spine chạy Docker và simulator InfiniBand, 116 bài tập tự chấm, quiz và đề thi thử | 🆓🧪 | https://github.com/pelarimaratoon/ncp-academy-lab |
 | NCP HGX Fabric Lab (pelarimaratoon) — 116 use case thực hành 6 cấp độ trên fabric Ethernet kiểu Cumulus (BGP, EVPN/VXLAN, ECN marking thật, mô hình PFC/DCQCN) kèm simulator subnet InfiniBand và ring all-reduce 4 node, có tự động verify; chạy bằng Docker | 🆓🧪 | https://github.com/pelarimaratoon/ncp-hgx-fabric-lab |
+| Lab Mira RDMA (mirastacklabs-ai) — khóa containerlab chạy ngay trên laptop về fabric RDMA: 11 lab (RoCEv2, PFC, ECN/DCQCN, iWARP vs RoCE, InfiniBand mô phỏng) với host soft-RoCE/siw thật quanh switch lossless mô phỏng, dashboard telemetry, công cụ sinh traffic, và tutor AI qua MCP | 🆓🧪 | https://github.com/mirastacklabs-ai/clab-mira-rdma |
 
 🧪 **Làm** (cần 2 máy có NIC tốc độ cao — tôi dùng 2 DGX Spark nối bằng một sợi cáp QSFP; writeup ở mục Dự án thực hành)
 1. `iperf3` (TCP) vs `ib_write_bw` (RDMA, perftest).
