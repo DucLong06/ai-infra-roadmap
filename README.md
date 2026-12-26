@@ -387,6 +387,7 @@ After these, Section 8 (AI Data Center) and the certifications are the natural n
 | Bare metal GPU cluster lab (Eniz Aksoy) — V100 + ConnectX-3 40GbE, from IPMI/BMC and Ubuntu install to RDMA/RoCEv2 and NCCL distributed training | 🆓🧪 | https://github.com/Enizaksoy/lab-baremetal-gpu-cluster |
 | NCP Academy Lab (pelarimaratoon) — full self-paced NCP HGX course on your laptop: 42 lessons in 6 modules (GPU foundations, InfiniBand, Cumulus Linux/NVUE, BGP/EVPN, Base Command Manager, Kubernetes, AI networking) with a Docker leaf-spine lab plus an InfiniBand simulator, 116 auto-verified exercises, quizzes and a practice exam | 🆓🧪 | https://github.com/pelarimaratoon/ncp-academy-lab |
 | NCP HGX Fabric Lab (pelarimaratoon) — 116 hands-on use cases in 6 levels on a Cumulus-style Ethernet fabric (BGP, EVPN/VXLAN, real ECN marking, PFC/DCQCN models) plus an InfiniBand subnet simulator and a 4-node ring all-reduce, with automatic verification; runs in Docker | 🆓🧪 | https://github.com/pelarimaratoon/ncp-hgx-fabric-lab |
+| Mira RDMA lab (mirastacklabs-ai) — laptop-runnable containerlab course for RDMA fabrics: 11 labs (RoCEv2, PFC, ECN/DCQCN, iWARP vs RoCE, simulated InfiniBand) with real soft-RoCE/siw hosts around a simulated lossless switch, telemetry dashboards, traffic tooling, and an MCP-based AI tutor | 🆓🧪 | https://github.com/mirastacklabs-ai/clab-mira-rdma |
 
 🧪 **Do** (needs two machines with high-speed NICs — I use two DGX Spark linked over one QSFP cable; writeup in Hands-on projects)
 1. `iperf3` (TCP) vs `ib_write_bw` (RDMA, perftest).
