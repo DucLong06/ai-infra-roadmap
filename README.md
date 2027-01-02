@@ -671,6 +671,7 @@ After these, Section 8 (AI Data Center) and the certifications are the natural n
 | 8 | NVIDIA NCP-AAI — Agentic AI (Professional) | https://www.nvidia.com/en-us/learn/certification/agentic-ai-professional/ |
 
 Exam simulator for CKA/CKAD/CKS: https://killer.sh/
+Free local exam simulator for CKA/CKAD/CKS/KCNA/KCSA (k3s, 220 seeded anti-memorization tasks, runs on 8 GB laptops): https://github.com/WhoisMonesh/kube-forge
 
 ---
 
