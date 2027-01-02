@@ -672,6 +672,7 @@ Sau 13 mục này, mục 8 (AI Data Center) và các chứng chỉ là bước t
 | 8 | NVIDIA NCP-AAI — Agentic AI (Professional) | https://www.nvidia.com/en-us/learn/certification/agentic-ai-professional/ |
 
 Simulator thi CKA/CKAD/CKS: https://killer.sh/
+Simulator thi miễn phí chạy local cho CKA/CKAD/CKS/KCNA/KCSA (k3s, 220 bài dạng seeded chống học vẹt, chạy được trên laptop 8 GB): https://github.com/WhoisMonesh/kube-forge
 
 ---
 
